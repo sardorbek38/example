@@ -1,0 +1,28 @@
+.topnavbar {
+    background: #F8F8F8;
+}
+
+.inner_top_nav {
+    padding: 17.14px 0 14.16px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.inner_top_nav p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 15px;
+    line-height: 21px;
+    vertical-align: middle;
+    color: #7E7E7E;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inner_top_nav div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
